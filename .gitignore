@@ -1,0 +1,10 @@
+# The original assessment has private tests, answer keys and authoring logs.
+# Never force-add this directory; keep it independent of the public repository.
+private_archive/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.DS_Store
+.pytest_cache/
