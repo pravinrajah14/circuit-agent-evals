@@ -4,6 +4,6 @@ Pravin Rajah developed this project with AI-assisted implementation and research
 
 AI assistants supported numerical implementation, task materials, validation checks and documentation. The exact line-by-line authorship of the implementation is not independently established, and this repository makes no claim that the code was entirely handwritten.
 
-Only a descriptive account of the project is public. The original solver, grader, test fixtures and expected trajectories are retained locally. No external test results, agent-produced candidate solutions, run transcripts or newly invented demonstration code are part of this repository.
+The public repository contains a descriptive account and aggregate reference validation measurements, including a later AI-assisted local archival recheck. The original solver, grader, test fixtures and expected trajectories are retained locally. No external test results, agent-produced candidate solutions, run transcripts or newly invented demonstration code are part of this repository.
 
 No reinforcement learning or model training was performed.

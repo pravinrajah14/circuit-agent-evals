@@ -33,6 +33,8 @@ This separation between correctness and speed is important: a fast approximation
 
 The reference was checked using tighter integration tolerances and independent direct-integration comparisons against a separate C solver. These checks were designed to identify errors attributable to the reference rather than the candidate. They also informed the selection of circuits and the runtime budget.
 
+The original authoring notes record agreement within 0.16% for an independent every-cycle check of seven free-running circuits. A tighter-tolerance diagnostic across all 17 long circuits reported a maximum discrepancy of approximately 0.107%. A later local archival recheck on December 26 passed 20/20 cases, with a worst normalized RMS error of 0.189% and a slowest case of 6.19 seconds. The local timing is not measured on a controlled single-core or standardized machine. These checks are separate and should not be interpreted as identical measurements. See [the validation report](validation-results.md).
+
 The original validation materials, circuit fixtures, reference code and grader are kept private. The full independent C implementation was not recovered in the available archive, so this write-up does not claim that the validation can be reproduced from this repository.
 
 ## Conclusions
